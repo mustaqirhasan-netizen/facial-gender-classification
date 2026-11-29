@@ -1,0 +1,43 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Large model files
+*.h5
+*.hdf5
+*.keras
+*.pth
+*.pt
+*.ckpt
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+
+# Secrets
+.env
